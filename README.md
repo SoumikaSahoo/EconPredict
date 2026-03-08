@@ -245,7 +245,4 @@ minikube delete
 
 ---
 
-## 📬 Acknowledgement
 
-**Task 1** built as a part of the **IEEE Computer Society Bangalore Chapter's Student Internship Program**.  
-The task was to containerize a simple Machine Learning model using Docker and test it on a local Kubernetes setup.
